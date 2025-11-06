@@ -1,0 +1,32 @@
+<!-- form3.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form with Validation</title>
+</head>
+<body>
+  <h2>Feedback Form</h2>
+  <form action="#" method="post">
+    <label>Department:</label>
+    <select name="department" required>
+      <option value="">Select Department</option>
+      <option>Software Engineering</option>
+      <option>Computer Science</option>
+      <option>Information Systems</option>
+      <option>Electrical Engineering</option>
+    </select><br><br>
+
+    <label>Comments:</label><br>
+    <textarea name="comments" rows="4" cols="40"></textarea><br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age" min="18" max="60" required><br><br>
+
+    <label>Zip Code:</label>
+    <input type="text" name="zipcode" pattern="[0-9]{5}" required><br><br>
+
+    <input type="submit" value="Submit">
+  </form>
+</body>
+</html>
