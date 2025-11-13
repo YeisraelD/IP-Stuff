@@ -1,0 +1,26 @@
+body {
+    background: rgb(245, 245, 245);
+}
+.wrapper-box {
+    border: 2px solid black;
+    margin: 0 200px 0 200px
+}
+.header {
+    border: 2px solid black;
+    display: flex;
+}
+.footer{
+    border: 2px solid black;
+}
+.content{
+    border: 2px solid black;
+    display: flex;
+}
+.p1{
+    margin-left: 960px;
+}
+.p2{
+    margin-left: 960px;
+}
+
+
