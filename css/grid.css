@@ -1,0 +1,33 @@
+.grid-container1{
+    display: grid;
+    grid: auto  / auto auto auto ;
+    grid-template-columns: 50px 50px 50px ;
+    justify-content: space-evenly;
+    grid-gap: 10px ;
+    background-color: blue;
+    padding: 10px;
+}
+.grid-container2{
+    display: grid;
+    grid:auto/auto auto auto;
+    grid-template-columns: 50px 50px 50px;
+    background-color: red;
+    justify-content: space-around;
+    padding: 10px;
+}
+.grid-container3{
+    display: grid;
+    grid:auto/auto auto auto;
+    grid-template-columns: 50px 50px 50px;
+    background-color: green;
+    justify-content: space-between;
+    padding: 10px;
+}
+.num{
+    background-color:white;
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    padding: 10px 10px;
+    
+}
