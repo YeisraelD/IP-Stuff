@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="flexbox.css">
+    </head>
+    <body>
+        <h3>Flex: auto; </h3>
+        <div class="container1">
+            <div class="flex-item"></div>
+            <div class="flex-item"></div>
+            <div class="flex-item"></div>
+        </div>
+        <h3>Flex: 0 1 30px;</h3>
+        <div class="container1">
+            <div class="flex-item1"></div>
+            <div class="flex-item1"></div>
+            <div class="flex-item1"></div>
+        </div>
+        <h3>Flex: 2 2;</h3>
+        <div class="container1">
+            <div class="flex-item2"></div>
+            <div class="flex-item2"></div>
+            <div class="flex-item2"></div>
+        </div>
+        <div class="container2">
+            <div class="flex-item3" style="flex-basis: auto">auto</div>
+            <div class="flex-item3"style="flex-basis: initial">initial</div>
+            <div class="flex-item3"style="flex-basis: inherit">inherit</div>
+            <div class="flex-item3"style="flex-basis: 150px;">150px</div>
+            <div class="flex-item3"style="flex-basis: auto">auto</div>
+        </div>
+        <br>
+        <div class="container4">
+            <div class="flex-item4" style="background-color: lightblue;">50%</div>
+            <div class="flex-item4" style="background-color: yellow;">100px</div>
+            <div class="flex-item4" style="background-color: lightpink;">200px</div>
+            <div class="flex-item4" style="background-color: lightsalmon;">100px</div>
+            <div class="flex-item4" style="background-color: lightgreen;">7em</div>
+        </div>
+        <h3>flex-grow: 0;</h3>
+        <div class="container5">
+            <div class="flex-item5">flex-item 1</div>
+            <div class="flex-item5">flex-item 2</div>
+            <div class="flex-item5">flex-item 3</div>
+        </div>
+        <h3>flex-grow: 1</h3>
+        <div class="container5">
+            <div class="flex-item5" style="flex-grow: 1;">flex-item 1</div>
+            <div class="flex-item5" style="flex-grow: 1;">flex-item 2</div>
+            <div class="flex-item5" style="flex-grow: 1;">flex-item 3</div>
+        </div>
+        <br>
+        <div class="container6">
+            <div class="flex-item6" style="flex-grow:0 ;">1</div>
+            <div class="flex-item6" style="flex-grow:4 ;">2</div>
+            <div class="flex-item6" style="flex-grow:0 ;">3</div>
+            <div class="flex-item6" style="flex-grow:6 ;">4</div>
+            <div class="flex-item6" style="flex-grow:1 ;">5</div>
+        </div>
+        <br>
+        <div class="container6">
+            <div class="flex-item6" style="flex-grow: 1;">1</div>
+            <div class="flex-item6" style="flex-grow: 9;">2</div>
+            <div class="flex-item6" style="flex-grow:1 ;">3</div>
+            <div class="flex-item6" style="flex-grow: 9;">4</div>
+            <div class="flex-item6" style="flex-grow:1 ;">5</div>
+        </div>
+        <br>
+        <div class="container7">
+            <div class="flex-item7"></div>
+            <div class="flex-item7"></div>
+            <div class="flex-item7" style="flex-shrink: 5;">5</div>
+            <div class="flex-item7" style="flex-shrink: initial;">initial</div>
+            <div class="flex-item7" style="flex-shrink: inherit;">inherit</div>
+        </div>
+        <br>
+        <div class="container7">
+            <div class="flex-item7"></div>
+            <div class="flex-item7" style="flex-shrink: 8;">8</div>
+            <div class="flex-item7" style="flex-shrink: 10;">10</div>
+            <div class="flex-item7" style="flex-shrink: 6;">6</div>
+            <div class="flex-item7"></div>
+        </div>
+        <div class="container8">
+            <div class="flex-item8" style="flex-shrink: 3;">1</div>
+            <div class="flex-item8" >2</div>
+            <div class="flex-item8" style="flex-shrink:5 ;">3</div>
+            <div class="flex-item8" >4</div>
+            <div class="flex-item8" >5</div>
+        </div>
+        <h2>flex-flow: row nowrap</h2>
+        <div id="row" class="mainrow">
+            <div class="item" style="background-color: lightblue;">1</div>
+            <div class="item" style="background-color: lightpink;">2</div>
+            <div class="item" style="background-color: lightgreen;">3</div>
+            <div class="item" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: row-reverse nowrap</h2>
+        <div id="rowrev" class="mainrow">
+            <div class="item" style="background-color: lightblue;">1</div>
+            <div class="item" style="background-color: lightpink;">2</div>
+            <div class="item" style="background-color: lightgreen;">3</div>
+            <div class="item" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column nowrap</h2>
+        <div id="col" class="maincol">
+            <div class="item" style="background-color: lightblue;">1</div>
+            <div class="item" style="background-color: lightpink;">2</div>
+            <div class="item" style="background-color: lightgreen;">3</div>
+            <div class="item" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column-reverse nowrap</h2>
+        <div id="colrev" class="maincol">
+            <div class="item" style="background-color: lightblue;">1</div>
+            <div class="item" style="background-color: lightpink;">2</div>
+            <div class="item" style="background-color: lightgreen;">3</div>
+            <div class="item" style="background-color: yellow;">4</div>
+        </div>
+        <br>
+
+        <h2>flex-flow: row wrap</h2>
+        <div id="rowRap" class="mainrowRap">
+            <div class="itemRap" style="background-color: lightblue;">1</div>
+            <div class="itemRap" style="background-color: lightpink;">2</div>
+            <div class="itemRap" style="background-color: lightgreen;">3</div>
+            <div class="itemRap" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: row-reverse wrap</h2>
+        <div id="rowrevRap" class="mainrowRap">
+            <div class="itemRap" style="background-color: lightblue;">1</div>
+            <div class="itemRap" style="background-color: lightpink;">2</div>
+            <div class="itemRap" style="background-color: lightgreen;">3</div>
+            <div class="itemRap" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column wrap</h2>
+        <div id="colRap" class="maincolRap">
+            <div class="itemRap" style="background-color: lightblue;">1</div>
+            <div class="itemRap" style="background-color: lightpink;">2</div>
+            <div class="itemRap" style="background-color: lightgreen;">3</div>
+            <div class="itemRap" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column-reverse wrap</h2>
+        <div id="colrevRap" class="maincolRap">
+            <div class="itemRap" style="background-color: lightblue;">1</div>
+            <div class="itemRap" style="background-color: lightpink;">2</div>
+            <div class="itemRap" style="background-color: lightgreen;">3</div>
+            <div class="itemRap" style="background-color: yellow;">4</div>
+        </div>
+        
+        <h2>flex-flow: row wrap-Reverse</h2>
+        <div id="rowRapRev" class="mainrowRap">
+            <div class="itemRapRev" style="background-color: lightblue;">1</div>
+            <div class="itemRapRev" style="background-color: lightpink;">2</div>
+            <div class="itemRapRev" style="background-color: lightgreen;">3</div>
+            <div class="itemRapRev" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: row-reverse wrap-Reverse</h2>
+        <div id="rowrevRapRev" class="mainrowRap">
+            <div class="itemRapRev" style="background-color: lightblue;">1</div>
+            <div class="itemRapRev" style="background-color: lightpink;">2</div>
+            <div class="itemRapRev" style="background-color: lightgreen;">3</div>
+            <div class="itemRapRev" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column wrap-Reverse</h2>
+        <div id="colRapRev" class="maincolRap">
+            <div class="itemRapRev" style="background-color: lightblue;">1</div>
+            <div class="itemRapRev" style="background-color: lightpink;">2</div>
+            <div class="itemRapRev" style="background-color: lightgreen;">3</div>
+            <div class="itemRapRev" style="background-color: yellow;">4</div>
+        </div>
+        <h2>flex-flow: column-reverse wrap-Reverse</h2>
+        <div id="colrevRapRev" class="maincolRap">
+            <div class="itemRapRev" style="background-color: lightblue;">1</div>
+            <div class="itemRapRev" style="background-color: lightpink;">2</div>
+            <div class="itemRapRev" style="background-color: lightgreen;">3</div>
+            <div class="itemRapRev" style="background-color: yellow;">4</div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,202 @@
+.container1{
+    
+    display: flex;
+    width: 200px;
+    height: 100px;
+    border: 1px solid black;
+    background-color: blue;
+    margin: 15px;
+    
+}
+
+.flex-item{
+    flex: auto;
+    
+}
+.flex-item1{
+    flex: 0 1 30px;
+
+}
+.flex-item2{
+    flex: 2 2 ;
+
+}
+.flex-item, .flex-item1,.flex-item2{
+    background-color: lightblue;
+    margin: 4px;
+}
+.container2{
+    display: flex;
+    background-color: lightblue;
+}
+.flex-item3{
+    background-color: white;
+    text-align: center;
+    margin: 5px;
+    padding: 50x;
+    
+}
+.container4{
+    display: flex;
+    border: 2px solid red;
+    background-color: blue;
+    height: 100px;
+}
+.container4 div{
+    padding-top: 25px;
+    flex-basis: 100px;
+}
+.flex-item4{
+    text-align: center;
+    font-size: 25px;
+}
+.container4 div:nth-of-type(1) { flex-basis: 50%;}
+.container4 div:nth-of-type(3) {flex-basis: 200px;}
+.container4 div:nth-of-type(5) {flex-basis: 7em;}
+
+.container5{
+    display: flex;
+    display: -webkit-flex;
+    background-color: green;
+    
+}
+.flex-item5{
+    background-color: lightgreen;
+    margin: 5px;
+    text-align: center;
+    padding-top: 20px;
+    width: 100px;
+    height: 100px;
+    font-size: 25px;
+}
+.flex-item5 div:nth-of-type(4) {flex-grow: 1;}
+.flex-item5 div:nth-of-type(5) {flex-grow: 1;}
+.flex-item5 div:nth-of-type(6) {flex-grow: 1;}
+
+.container6{
+    display: flex;
+    background-color: green;
+
+}
+.flex-item6{
+    background-color: lightgreen;
+    margin: 5px;
+    height: 100px;
+    width: 100px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.container7{
+    width: 400px;
+    height: 100px;
+    border: 5px solid red;
+    display: flex;
+    margin: 30px;
+    background-color: blue;
+}
+.flex-item7{
+    background-color: lightblue;
+    margin: 5px;
+    font-size: 25px;
+    text-align: center;
+    padding-top: 20px;
+    flex-basis: 100px;
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.container8{
+    width: 400px;
+    height: 100px;
+    padding: 10px;
+    display: flex;
+    background-color: lightblue;
+}
+.flex-item8{
+    background-color: lightpink;
+    margin: 5px;
+    text-align: center;
+    font-size: 30px;
+    flex-grow: 0;
+    flex-basis: 150px;
+    flex-shrink: 1;
+}
+.mainrow{
+    width: 400px;
+    height: 50;
+    border: 5px solid red;
+    display: flex;
+}
+.maincol{
+    width: 100px;
+    height: 200px;
+    border: 5px solid red;
+    display: flex;
+}
+.item{
+    width: 100;
+    height: 50;
+    display: flex;
+    font-size: 20px;
+    flex-grow: 1;
+}
+#row { flex-flow: row nowrap;}
+#rowrev{flex-flow: row-reverse nowrap;}
+#col{flex-flow: column nowrap;}
+#colrev{flex-flow: column-reverse nowrap;}
+
+.mainrowRap{
+    width: 200px;
+    height: 100px;
+    border: 5px solid red;
+     display: flex;
+}
+.maincolRap{
+    width: 200px;
+    height: 150px;
+    border: 5px solid red;
+    display: flex;
+    
+}
+.itemRap{
+    width:  100px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    font-size: 20px;
+    flex-grow: 0;
+}
+#rowRap { flex-flow: row wrap; }
+#rowrevRap { flex-flow: row-reverse wrap; }
+#colRap { flex-flow: column wrap; }
+#colrevRap { flex-flow: column-reverse wrap; }
+
+.mainrowRapRev{
+    width: 200px;
+    height: 100px;
+    border: 5px solid red;
+     display: flex;
+}
+.maincolRapRev{
+    width: 200px;
+    height: 150px;
+    border: 5px solid red;
+    display: flex;
+    
+}
+.itemRapRev{
+    width:  100px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    font-size: 20px;
+    flex-grow: 0;
+}
+#rowRapRev { flex-flow: row wrap-reverse; }
+#rowrevRapRev { flex-flow: row-reverse wrap-reverse; }
+#colRapRev { flex-flow: column wrap-reverse; }
+#colrevRapRev { flex-flow: column-reverse wrap-reverse; }
