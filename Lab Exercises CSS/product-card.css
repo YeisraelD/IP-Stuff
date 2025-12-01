@@ -11,15 +11,12 @@
 } 
 .product-card :hover{
     transform: scale(1.05);
+    animation: fade 1.5s ease-in-out;
 }
 
 @keyframes fade {
     from{ opacity: 0;}
     to{ opacity: 1;}
-}
-
-.card {
-    animation: fade 1.5s ease-in-out;
 }
 
 .card{
