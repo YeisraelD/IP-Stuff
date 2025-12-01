@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Dynamic Theme</title>
+        <link rel="stylesheet" href="dynamicTherem.css">
+
+        
+    </head>
+    <body>
+        <button id="btn" class="btn"> Toggle Theme</button>
+        <h1>welcome To My Blog</h1>
+        <p>Here I am with  other back story of my awesome or hellish day</p>
+        <script>
+            const btn = document.getElementById("btn");
+
+            btn.addEventListener("click", () => {
+                document.body.classList.toggle("dark-mode")
+            })
+        </script>
+        <button>Explore My Days</button>
+    </body>
+</html>

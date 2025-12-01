@@ -1,6 +1,9 @@
 .intro{
     font-family: 'Meringue', sans-serif;
     padding: 20px; 
+    align-items: center;
+    text-align: center;
+    font-size: 25px;
 }
 .gallery{
     display: grid;
@@ -13,16 +16,17 @@
     width: 200px;
     height: 200px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 20px;
 }
 .works{
-    font-size: 25px;
-    font-weight: lighter;
+    font-size: 20px;
+    font-weight: light;
     padding: 5px;
     color: white;
     text-align: left;   
-    padding: 10px;
-    font-family: 'Meringue', sans-serif;
+    padding: 20px;
+    
+    font-family: 'Verdana', sans-serif;
 }
 
 body{
