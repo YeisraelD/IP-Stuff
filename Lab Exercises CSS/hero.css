@@ -1,0 +1,9 @@
+.hero{
+    background-image:url(startup.jpg) ;
+    height: 95vh;
+    padding: 20px;
+    background-size: cover;
+    align-items: center;
+    text-align: center;
+    text-shadow: 20px;
+}
