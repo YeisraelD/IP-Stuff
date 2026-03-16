@@ -2,7 +2,8 @@
 Task: Write a PHP script using switch to display a message for different days.
 Concepts to Apply: switch statement. -->
 <?php 
-$day = "Monday";
+// $day = "Monday";
+$day = date("l"); // Get the current day of the week
 switch($day) {
     case "Monday":
         echo "today is monday, get up yo";
