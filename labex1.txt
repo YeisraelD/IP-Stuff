@@ -1,0 +1,62 @@
+Lab Exercises
+PHP Basics and Form Handling
+1.A developer wants to confirm that PHP is working correctly on the server.
+Task: Write a PHP script that prints the message “PHP is running successfully.” in the browser.
+Concepts to Apply: PHP syntax, echo/print, basic script execution.
+2. A student wants to display personal information on a webpage.
+Task: Create PHP variables for name, age, and department, then display them on the webpage.
+Concepts to Apply: Variables, data types, output using echo.
+3. A small shop system needs to calculate the total cost of two products.
+Task: Write a PHP script that stores the prices of two items and calculates the total price.
+Concepts to Apply: Variables, arithmetic operators.
+4. A website checks if a user is eligible to vote.
+Task: Write a PHP program that checks if the age is 18 or above and displays an appropriate message.
+Concepts to Apply: Conditional statements (if).
+5. A school system needs to assign grades based on student marks.
+Task: Create a PHP script that assigns grades A, B, C, or F based on a given score.
+Concepts to Apply: if–elseif–else statements, comparison operators.
+6. A scheduling system displays messages based on the day of the week.
+Task: Write a PHP script using switch to display a message for different days.
+Concepts to Apply: switch statement.
+7. A developer wants to display numbers for debugging purposes.
+Task: Use a for loop to display numbers from 1 to 10 on the webpage.
+Concepts to Apply: for loop, iteration.
+8. A system must display even numbers within a specific range.
+Task: Write a PHP program using a while loop to display even numbers from 1 to 20.
+Concepts to Apply: while loop, arithmetic operations.
+9. A website stores a list of popular programming languages.
+Task: Create an indexed array containing at least five programming languages and display them.
+Concepts to Apply: Indexed arrays, loops.
+10. A business directory stores information about a business.
+Task: Create an associative array storing business name, category, and location, then display the details.
+Concepts to Apply: Associative arrays, array access.
+11. A system manages a list of multiple businesses.
+Task: Create a multidimensional array to store information about three businesses and display their names.
+Concepts to Apply: Multidimensional arrays, array iteration.
+12. A developer wants reusable code to calculate totals.
+Task: Write a function that takes two numbers as parameters and returns their sum.
+Concepts to Apply: Functions, parameters, return values.
+13. A greeting system displays personalized messages.
+Task: Create a function that takes a user’s name as input and displays a greeting message.
+Concepts to Apply: Functions, parameters.
+14. A website needs to store constant configuration values.
+Task: Define a constant for the website name and display it on the webpage.
+Concepts to Apply: PHP constants using define().
+15. A website allows users to search for products.
+Task: Create an HTML form using GET that allows users to enter a search keyword and display the result using PHP.
+Concepts to Apply: Forms, GET method, $_GET.
+16. A login system collects user credentials.
+Task: Create a POST form that collects a username and password and displays the submitted username.
+Concepts to Apply: Forms, POST method, $_POST.
+17. A feedback system collects user messages.
+Task: Create a form that accepts name and message, then display the submitted information.
+Concepts to Apply: Form handling, POST method.
+18. A registration system must ensure required fields are filled.
+Task: Validate that username and email are not empty before processing the form.
+Concepts to Apply: Input validation, empty(), isset().
+19. A website needs to ensure users provide valid email addresses.
+Task: Write a PHP script that validates an email address entered from a form.
+Concepts to Apply: filter_var(), email validation.
+20. A user wants to upload a profile picture to a website.
+Task: Create a PHP script that uploads an image file and stores it in an uploads folder.
+Concepts to Apply: File upload handling, $_FILES, move_uploaded_file().
